@@ -1,4 +1,4 @@
-# ACME-Chat-Program system design document
+# ACME-Chat-Program System Design Document
 The ACME custom program allows custom chat program for employees. 
 This is a final project report for the software engineering course that outlines the design and development of a custom chat program for ACME Corporation. 
 The proposed system supports real-time group and individual messaging, file transfers up to 50MB, and full managerial monitoring of chats.
